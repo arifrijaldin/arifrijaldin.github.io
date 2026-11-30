@@ -1,7 +1,7 @@
 # 🏛️ Hybrid Integration & Enterprise Financial Reconciliation Platform
 
 [![Author](https://img.shields.io/badge/Author-Akhmad%20Arif%20Rijaldin%2C%20S.Kom.-blue.svg)](https://arifrijaldin1portofolio.netlify.app/)
-[![Role](https://img.shields.io/badge/Role-Senior%20Full--Stack%20AI%20%26%20Systems%20Integration%20Engineer-purple.svg)]()
+[![Role](https://img.shields.io/badge/Role-AI%20%26%20Multi--Domain%20Solutions%20Specialist-purple.svg)]()
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Database](https://img.shields.io/badge/Database-SAP%20Sybase%2017%20%7C%20SQLite-orange.svg)]()
 [![Frontend](https://img.shields.io/badge/UI-Tailwind%20CSS%20%7C%20Glassmorphism-cyan.svg)]()
